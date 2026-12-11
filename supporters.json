@@ -1,60 +1,8 @@
 {
-  "VERSION": "1.0.3",
+  "VERSION": "1.0.4",
   "BETA_TESTERS": [
     {
-      "discord_username": "bobweirdick",
-      "display_name": ""
-    },
-    {
-      "discord_username": "stryyk3r",
-      "display_name": ""
-    },
-    {
-      "discord_username": "hyperz.",
-      "display_name": ""
-    },
-    {
       "discord_username": "leobud",
-      "display_name": ""
-    },
-    {
-      "discord_username": "psq",
-      "display_name": ""
-    },
-    {
-      "discord_username": "luke867656",
-      "display_name": ""
-    },
-    {
-      "discord_username": "czshomer",
-      "display_name": ""
-    },
-    {
-      "discord_username": "pandaman12345777",
-      "display_name": ""
-    },
-    {
-      "discord_username": "shadow_arkfrance",
-      "display_name": ""
-    },
-    {
-      "discord_username": "notxana.",
-      "display_name": ""
-    },
-    {
-      "discord_username": "jakeyyy95",
-      "display_name": ""
-    },
-    {
-      "discord_username": "roaep",
-      "display_name": ""
-    },
-    {
-      "discord_username": "thomas.1509",
-      "display_name": ""
-    },
-    {
-      "discord_username": "grizzbearcub",
       "display_name": ""
     },
     {
@@ -62,11 +10,15 @@
       "display_name": ""
     },
     {
-      "discord_username": "ziluq",
+      "discord_username": "psq",
       "display_name": ""
     },
     {
-      "discord_username": "__nemo___",
+      "discord_username": "bobweirdick",
+      "display_name": ""
+    },
+    {
+      "discord_username": "sergixx",
       "display_name": ""
     },
     {
@@ -75,6 +27,346 @@
     },
     {
       "discord_username": "bansheexo",
+      "display_name": ""
+    },
+    {
+      "discord_username": "luke867656",
+      "display_name": ""
+    },
+    {
+      "discord_username": "hyperz.",
+      "display_name": ""
+    },
+    {
+      "discord_username": "alta",
+      "display_name": ""
+    },
+    {
+      "discord_username": "themorphling",
+      "display_name": ""
+    },
+    {
+      "discord_username": "urstrully00",
+      "display_name": ""
+    },
+    {
+      "discord_username": "thomas.1509",
+      "display_name": ""
+    },
+    {
+      "discord_username": "ubecc",
+      "display_name": ""
+    },
+    {
+      "discord_username": "roaep",
+      "display_name": ""
+    },
+    {
+      "discord_username": "__nemo___",
+      "display_name": ""
+    },
+    {
+      "discord_username": "ziluq",
+      "display_name": ""
+    },
+    {
+      "discord_username": "bulkbiceps",
+      "display_name": ""
+    },
+    {
+      "discord_username": "romoslayer",
+      "display_name": ""
+    },
+    {
+      "discord_username": "stevie_senpai",
+      "display_name": ""
+    },
+    {
+      "discord_username": "shiru_sun",
+      "display_name": ""
+    },
+    {
+      "discord_username": "originaljag24",
+      "display_name": ""
+    },
+    {
+      "discord_username": "toxin041",
+      "display_name": ""
+    },
+    {
+      "discord_username": "pandaman12345777",
+      "display_name": ""
+    },
+    {
+      "discord_username": "krenko_hfi.gg",
+      "display_name": ""
+    },
+    {
+      "discord_username": "tpb2",
+      "display_name": ""
+    },
+    {
+      "discord_username": "wolfysim",
+      "display_name": ""
+    },
+    {
+      "discord_username": "prexusdk",
+      "display_name": ""
+    },
+    {
+      "discord_username": "grizzbearcub",
+      "display_name": ""
+    },
+    {
+      "discord_username": "sgmatrix.",
+      "display_name": ""
+    },
+    {
+      "discord_username": "stryyk3r",
+      "display_name": ""
+    },
+    {
+      "discord_username": ".shizai",
+      "display_name": ""
+    },
+    {
+      "discord_username": "moumou228",
+      "display_name": ""
+    },
+    {
+      "discord_username": "baboon0249",
+      "display_name": ""
+    },
+    {
+      "discord_username": "shad4238",
+      "display_name": ""
+    },
+    {
+      "discord_username": ".gianlud",
+      "display_name": ""
+    },
+    {
+      "discord_username": "alfamega",
+      "display_name": ""
+    },
+    {
+      "discord_username": "anthony_1",
+      "display_name": ""
+    },
+    {
+      "discord_username": "_cocojambo_",
+      "display_name": ""
+    },
+    {
+      "discord_username": "dide8442",
+      "display_name": ""
+    },
+    {
+      "discord_username": "brynhildkhyra",
+      "display_name": ""
+    },
+    {
+      "discord_username": "narcoberyontop",
+      "display_name": ""
+    },
+    {
+      "discord_username": "itzjdgames",
+      "display_name": ""
+    },
+    {
+      "discord_username": "notxana.",
+      "display_name": ""
+    },
+    {
+      "discord_username": "raconin",
+      "display_name": ""
+    },
+    {
+      "discord_username": "quantumxipher",
+      "display_name": ""
+    },
+    {
+      "discord_username": "vitowu",
+      "display_name": ""
+    },
+    {
+      "discord_username": "paradise34",
+      "display_name": ""
+    },
+    {
+      "discord_username": "dumbfluffydog",
+      "display_name": ""
+    },
+    {
+      "discord_username": "neuroticheretic",
+      "display_name": ""
+    },
+    {
+      "discord_username": "minhduca",
+      "display_name": ""
+    },
+    {
+      "discord_username": "amorking17",
+      "display_name": ""
+    },
+    {
+      "discord_username": "eleskinex",
+      "display_name": ""
+    },
+    {
+      "discord_username": "sr.renegade",
+      "display_name": ""
+    },
+    {
+      "discord_username": "czshomer",
+      "display_name": ""
+    },
+    {
+      "discord_username": "jp_2029",
+      "display_name": ""
+    },
+    {
+      "discord_username": "novaelix",
+      "display_name": ""
+    },
+    {
+      "discord_username": "nastyjake",
+      "display_name": ""
+    },
+    {
+      "discord_username": "darkusbkd",
+      "display_name": ""
+    },
+    {
+      "discord_username": "shadow_arkfrance",
+      "display_name": ""
+    },
+    {
+      "discord_username": "gouje",
+      "display_name": ""
+    },
+    {
+      "discord_username": "mattidawg",
+      "display_name": ""
+    },
+    {
+      "discord_username": "vig_bigpond",
+      "display_name": ""
+    },
+    {
+      "discord_username": "falke1895",
+      "display_name": ""
+    },
+    {
+      "discord_username": "sanro_s",
+      "display_name": ""
+    },
+    {
+      "discord_username": "semitsvetick",
+      "display_name": ""
+    },
+    {
+      "discord_username": "mikesw21",
+      "display_name": ""
+    },
+    {
+      "discord_username": "zapthekiller",
+      "display_name": ""
+    },
+    {
+      "discord_username": "voolbin",
+      "display_name": ""
+    },
+    {
+      "discord_username": "astroarkserver",
+      "display_name": ""
+    },
+    {
+      "discord_username": "dean7673",
+      "display_name": ""
+    },
+    {
+      "discord_username": "d.w.s",
+      "display_name": ""
+    },
+    {
+      "discord_username": "20two_",
+      "display_name": ""
+    },
+    {
+      "discord_username": "c_a_b_r_a",
+      "display_name": ""
+    },
+    {
+      "discord_username": "astral017",
+      "display_name": ""
+    },
+    {
+      "discord_username": "pyscho974",
+      "display_name": ""
+    },
+    {
+      "discord_username": "med_45",
+      "display_name": ""
+    },
+    {
+      "discord_username": "edvan04",
+      "display_name": ""
+    },
+    {
+      "discord_username": "yeroc_1",
+      "display_name": ""
+    },
+    {
+      "discord_username": "lollipop.123",
+      "display_name": ""
+    },
+    {
+      "discord_username": "mortien007",
+      "display_name": ""
+    },
+    {
+      "discord_username": "soofii10",
+      "display_name": ""
+    },
+    {
+      "discord_username": "pichulone",
+      "display_name": ""
+    },
+    {
+      "discord_username": "oldman2457",
+      "display_name": ""
+    },
+    {
+      "discord_username": "fuzzywuzzy0095_63307",
+      "display_name": ""
+    },
+    {
+      "discord_username": "theonlyzento",
+      "display_name": ""
+    },
+    {
+      "discord_username": "b4gna",
+      "display_name": ""
+    },
+    {
+      "discord_username": "jareth3499",
+      "display_name": ""
+    },
+    {
+      "discord_username": "xgigabytex",
+      "display_name": ""
+    },
+    {
+      "discord_username": "thrownsparks",
+      "display_name": ""
+    },
+    {
+      "discord_username": "xlazyus",
+      "display_name": ""
+    },
+    {
+      "discord_username": "harksquirtle",
       "display_name": ""
     }
   ],
